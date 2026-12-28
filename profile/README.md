@@ -1,3 +1,3 @@
-## BOOLIDAL
+## BOOLIDES
 
-BOOLIDAL is a group of cool people!
+BOOLIDES 🜸 is a group of cool people!
