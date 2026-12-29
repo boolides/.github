@@ -1,3 +1,3 @@
-## BOOLIDES
+## Bolidery
 
-BOOLIDES 🜸 is a group of cool people!
+Where every members is a 🜸 bolide!
